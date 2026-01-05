@@ -1,0 +1,489 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Arlene's Portofolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="minecraft-bg"></div>
+
+    <div class="zombie" id="zombie">
+        <div class="zombie-head">
+            <div class="eye left"></div>
+            <div class="eye right"></div>
+            <div class="mouth"></div>
+        </div>
+        <div class="zombie-body"></div>
+        <div class="zombie-arm left"></div>
+        <div class="zombie-arm right"></div>
+        <div class="zombie-leg left"></div>
+        <div class="zombie-leg right"></div>
+    </div>
+
+    <div class="chicken" id="chicken">
+        <div class="chicken-comb"></div>
+        <div class="chicken-head">
+            <div class="chicken-eye left"></div>
+            <div class="chicken-eye right"></div>
+            <div class="chicken-beak"></div>
+        </div>
+        <div class="chicken-body"></div>
+        <div class="chicken-wing left"></div>
+        <div class="chicken-wing right"></div>
+        <div class="chicken-leg left"></div>
+        <div class="chicken-leg right"></div>
+    </div>
+
+    <div class="cursor" id="cursor"></div>
+
+    <div class="alert-message" id="alertMessage">
+        <div class="alert-content">
+            <span class="diamond">💎</span>
+            <span id="alertText">Hi! This is Arlene's World</span>
+            <span class="diamond">💎</span>
+        </div>
+    </div>
+
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <span class="logo-icon">⛏️</span>
+                <span class="logo-text">MINECRAFT.DEV</span>
+            </div>
+            <div class="nav-menu">
+                <button class="nav-btn active" data-section="home">HOME</button>
+                <button class="nav-btn" data-section="about">ABOUT</button>
+                <button class="nav-btn" data-section="experience">EXPERIENCE</button>
+                <button class="nav-btn" data-section="contact">CONTACT</button>
+            </div>
+        </div>
+    </nav>
+
+    <section class="hero" id="home">
+        <div class="floating-blocks" id="floatingBlocks"></div>
+        
+        <div class="hero-content">
+            <div class="avatar-container">
+                <div class="avatar-glow"></div>
+              <div class="avatar-box">
+                <img src="profile.jpeg" alt="Arlene" class="avatar-image">
+                </div>
+
+                <div class="health-bar">
+                    <span class="heart">❤️</span>
+                    <span class="heart">❤️</span>
+                    <span class="heart">❤️</span>
+                    <span class="heart">❤️</span>
+                    <span class="heart">❤️</span>
+                    <span class="heart">❤️</span>
+                    <span class="heart">❤️</span>
+                    <span class="heart">❤️</span>
+                    <span class="heart">❤️</span>
+                    <span class="heart">❤️</span>
+                </div>
+            </div>
+
+            <div class="hero-badge">
+                <span>⚔️</span> DATA ANALYST • FULL STACK DEVELOPER
+            </div>
+
+            <h1 class="hero-title">Arlene Sashenka</h1>
+            
+            <p class="hero-subtitle">
+                Mining bugs and crafting elegant code solutions. Building digital worlds one block at a time.
+            </p>
+
+            <div class="stats-grid">
+                <div class="stat-box">
+                    <div class="stat-icon">💎</div>
+                    <div class="stat-value">15+</div>
+                    <div class="stat-label">Projects</div>
+                </div>
+                <div class="stat-box">
+                    <div class="stat-icon">🏆</div>
+                    <div class="stat-value">8+</div>
+                    <div class="stat-label">Awards</div>
+                </div>
+                <div class="stat-box">
+                    <div class="stat-icon">⚡</div>
+                    <div class="stat-value">3+</div>
+                    <div class="stat-label">Years XP</div>
+                </div>
+            </div>
+
+            <button class="cta-button" id="ctaButton">
+                <span>💎</span>
+                <span>ENTER WORLD</span>
+                <span>💎</span>
+            </button>
+        </div>
+    </section>
+
+    <section class="about-section" id="about">
+        <div class="section-container">
+            <div class="section-header">
+                <h2 class="section-title">📦 PLAYER INVENTORY</h2>
+            </div>
+
+            <div class="about-grid">
+
+                <div class="info-card">
+                    <h3 class="card-title">
+                        <span>⛏️</span>
+                        PLAYER INFO
+                    </h3>
+                    <div class="info-list">
+                        <div class="info-item">
+                            <div class="info-label">
+                                <span>👤</span> USERNAME
+                            </div>
+                            <div class="info-value">Arlene Sashenka</div>
+                        </div>
+                        <div class="info-item">
+                            <div class="info-label">
+                                <span>🎮</span> PLAYER ID 
+                            </div>
+                            <div class="info-value">2315101057</div>
+                        </div>
+                        <div class="info-item">
+                            <div class="info-label">
+                                <span>⚡</span> SPECIALTY (HOBI)
+                            </div>
+                            <div class="info-value">Gaming, Building Funny Projects, and Questioning Something Uncanny</div>
+                        </div>
+                        <div class="info-item">
+                            <div class="info-label">
+                                <span>⭐</span> MAIN QUEST (CITA-CITA)
+                            </div>
+                            <div class="info-value">Menjadi Senior Software Engineer di Big Tech Company & Menjadi Kaya Raya</div>
+                        </div>
+                    </div>
+                </div>
+
+
+                <div class="info-card">
+                    <h3 class="card-title">
+                        <span>💎</span>
+                        ENCHANTMENTS
+                    </h3>
+                    <div class="skills-list">
+                        <div class="skill-item">
+                            <div class="skill-header">
+                                <span class="skill-name">
+                                    <span class="skill-icon">📦</span>
+                                    HTML & CSS
+                                </span>
+                                <span class="skill-level">LVL 95</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-fill" style="width: 95%;" data-color="orange"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-header">
+                                <span class="skill-name">
+                                    <span class="skill-icon">📦</span>
+                                    JavaScript
+                                </span>
+                                <span class="skill-level">LVL 90</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-fill" style="width: 90%;" data-color="yellow"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-header">
+                                <span class="skill-name">
+                                    <span class="skill-icon">📦</span>
+                                    React & Next.js
+                                </span>
+                                <span class="skill-level">LVL 88</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-fill" style="width: 88%;" data-color="cyan"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-header">
+                                <span class="skill-name">
+                                    <span class="skill-icon">📦</span>
+                                    Node.js & Express
+                                </span>
+                                <span class="skill-level">LVL 85</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-fill" style="width: 85%;" data-color="green"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-header">
+                                <span class="skill-name">
+                                    <span class="skill-icon">📦</span>
+                                    Python & Django (a bit)
+                                </span>
+                                <span class="skill-level">LVL 82</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-fill" style="width: 82%;" data-color="blue"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-header">
+                                <span class="skill-name">
+                                    <span class="skill-icon">📦</span>
+                                    MongoDB
+                                </span>
+                                <span class="skill-level">LVL 80</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-fill" style="width: 80%;" data-color="green"></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="xp-container">
+                        <div class="xp-header">
+                            <span class="xp-label">XP LEVEL</span>
+                            <span class="xp-value">58</span>
+                        </div>
+                        <div class="xp-bar">
+                            <div class="xp-fill"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <section class="experience-section" id="experience">
+        <div class="section-container">
+            <div class="section-header">
+                <h2 class="section-title">🏆 ACHIEVEMENTS & QUESTS</h2>
+            </div>
+
+
+            <div class="exp-category">
+                <h3 class="category-title">
+                    <span>💼</span> WORK EXPERIENCE
+                </h3>
+                <div class="exp-grid">
+                    <div class="exp-card">
+                        <div class="exp-icon">🚀</div>
+                        <div class="exp-content">
+                            <h4 class="exp-title">Backend Engineer Intern</h4>
+                            <p class="exp-company">TechStartup Indonesia</p>
+                            <p class="exp-date">Jun 2024 - Aug 2024</p>
+                            <ul class="exp-list">
+                                <li>Developed RESTful APIs using Node.js & Express handling 10K+ requests/day</li>
+                                <li>Implemented JWT authentication and role-based access control</li>
+                                <li>Optimized database queries reducing response time by 40%</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="exp-card">
+                        <div class="exp-icon">💻</div>
+                        <div class="exp-content">
+                            <h4 class="exp-title">Frontend Developer Intern</h4>
+                            <p class="exp-company">Digital Agency Bali</p>
+                            <p class="exp-date">Jan 2024 - May 2024</p>
+                            <ul class="exp-list">
+                                <li>Built responsive web applications using React & Tailwind CSS</li>
+                                <li>Collaborated with design team to implement pixel-perfect UI</li>
+                                <li>Improved website performance achieving 95+ Lighthouse score</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="exp-card">
+                        <div class="exp-icon">🎓</div>
+                        <div class="exp-content">
+                            <h4 class="exp-title">Freelancer</h4>
+                            <p class="exp-company">Everywhere</p>
+                            <p class="exp-date">Sep 2023 - Dec 2023</p>
+                            <ul class="exp-list">
+                                <li>Mentored 30+ students in HTML, CSS, JavaScript fundamentals</li>
+                                <li>Created some simple website</li>
+                                <li>Conducted code reviews and debugging sessions</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="exp-category">
+                <h3 class="category-title">
+                    <span>📚</span> COURSES & CERTIFICATIONS
+                </h3>
+                <div class="exp-grid">
+                    <div class="exp-card">
+                        <div class="exp-icon">🎯</div>
+                        <div class="exp-content">
+                            <h4 class="exp-title">Full Stack Web Development</h4>
+                            <p class="exp-company">Udemy - The Complete Web Developer</p>
+                            <p class="exp-date">Completed: Mar 2024</p>
+                            <ul class="exp-list">
+                                <li>React, Node.js, MongoDB, Express</li>
+                                <li>Built 5 full-stack projects from scratch</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="exp-card">
+                        <div class="exp-icon">⚡</div>
+                        <div class="exp-content">
+                            <h4 class="exp-title">JavaScript Algorithms & Data Structures</h4>
+                            <p class="exp-company">freeCodeCamp Certification</p>
+                            <p class="exp-date">Completed: Jan 2024</p>
+                            <ul class="exp-list">
+                                <li>300+ hours of coding challenges</li>
+                                <li>ES6, OOP, Functional Programming</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="exp-card">
+                        <div class="exp-icon">🐍</div>
+                        <div class="exp-content">
+                            <h4 class="exp-title">Python for Data Science & AI</h4>
+                            <p class="exp-company">IBM - Coursera</p>
+                            <p class="exp-date">Completed: Nov 2023</p>
+                            <ul class="exp-list">
+                                <li>Python, NumPy, Pandas, Matplotlib</li>
+                                <li>Machine Learning fundamentals</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="exp-card">
+                        <div class="exp-icon">☁️</div>
+                        <div class="exp-content">
+                            <h4 class="exp-title">AWS Cloud Practitioner</h4>
+                            <p class="exp-company">Amazon Web Services</p>
+                            <p class="exp-date">Completed: Aug 2023</p>
+                            <ul class="exp-list">
+                                <li>EC2, S3, Lambda, RDS</li>
+                                <li>Cloud architecture & deployment</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="exp-category">
+                <h3 class="category-title">
+                    <span>🏅</span> COMPETITIONS & AWARDS
+                </h3>
+                <div class="exp-grid">
+                    <div class="exp-card highlight">
+                        <div class="exp-icon">🥇</div>
+                        <div class="exp-content">
+                            <h4 class="exp-title">1st Place - National Hackathon 2024</h4>
+                            <p class="exp-company">Indonesia Tech Innovation Challenge</p>
+                            <p class="exp-date">Oct 2024</p>
+                            <ul class="exp-list">
+                                <li>Built AI-powered study assistant app in 48 hours</li>
+                                <li>Won Rp 25,000,000 + incubation program</li>
+                                <li>Featured in tech media coverage</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="exp-card highlight">
+                        <div class="exp-icon">🥈</div>
+                        <div class="exp-content">
+                            <h4 class="exp-title">2nd Place - Web Design Competition</h4>
+                            <p class="exp-company">Bali Tech Fest 2024</p>
+                            <p class="exp-date">Jul 2024</p>
+                            <ul class="exp-list">
+                                <li>Created responsive e-commerce platform</li>
+                                <li>Won Rp 10,000,000 prize</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="exp-card">
+                        <div class="exp-icon">🏆</div>
+                        <div class="exp-content">
+                            <h4 class="exp-title">Finalist - Google Solution Challenge</h4>
+                            <p class="exp-company">Google Developer Student Clubs</p>
+                            <p class="exp-date">Apr 2024</p>
+                            <ul class="exp-list">
+                                <li>Top 50 from 3000+ teams globally</li>
+                                <li>Built social impact mobile app</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="exp-card">
+                        <div class="exp-icon">💡</div>
+                        <div class="exp-content">
+                            <h4 class="exp-title">Best Innovation Award</h4>
+                            <p class="exp-company">Campus IT Competition 2023</p>
+                            <p class="exp-date">Dec 2023</p>
+                            <ul class="exp-list">
+                                <li>Developed smart campus IoT system</li>
+                                <li>Won Rp 5,000,000 prize</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="exp-card">
+                        <div class="exp-icon">⚡</div>
+                        <div class="exp-content">
+                            <h4 class="exp-title">Top 10 - Competitive Programming</h4>
+                            <p class="exp-company">National Coding Competition</p>
+                            <p class="exp-date">Sep 2023</p>
+                            <ul class="exp-list">
+                                <li>Solved 50+ algorithm problems</li>
+                                <li>Competed with 500+ participants</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="contact-section" id="contact">
+        <div class="section-container">
+            <div class="section-header">
+                <h2 class="section-title">📬 MULTIPLAYER CONNECTION</h2>
+            </div>
+
+            <div class="contact-grid">
+                <a href="mailto:arlenesashenka@gmail.com" class="contact-box email">
+                    <div class="contact-icon">📧</div>
+                    <div class="contact-label">Email</div>
+                </a>
+                <a href="https://github.com/Arlene131" target="_blank" class="contact-box github">
+                    <div class="contact-icon">💻</div>
+                    <div class="contact-label">GitHub</div>
+                </a>
+                <a href="https://www.linkedin.com/in/arlene-sashenka-904829210/" target="_blank" class="contact-box linkedin">
+                    <div class="contact-icon">💼</div>
+                    <div class="contact-label">LinkedIn</div>
+                </a>
+                <a href="https://instagram.com/sasshenne" target="_blank" class="contact-box instagram">
+                    <div class="contact-icon">📷</div>
+                    <div class="contact-label">Instagram</div>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <p>
+                <span>⛏️</span>
+                Mined & Crafted with ❤️ by Arlene • 2025
+            </p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
